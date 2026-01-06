@@ -90,5 +90,6 @@
     "prosemirror-model": "^1.14.1",
     "prosemirror-state": "^1.3.4",
     "prosemirror-view": "^1.18.7"
+    ,"@toast-ui/toastmark": "file:../../libs/toastmark"
   }
 }

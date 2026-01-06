@@ -66,12 +66,14 @@ if (!pkg) {
 if (script === 'test') {
   spawn('jest', ['--watch', '--projects', path], {
     stdio: 'inherit',
+    shell: true,
   }).on('exit', (code) => {
     exit(code);
   });
 } else {
   spawn('lerna', ['run', '--stream', '--scope', pkg, script], {
     stdio: 'inherit',
+    shell: true,
   }).on('exit', (code) => {
     exit(code);
   });
